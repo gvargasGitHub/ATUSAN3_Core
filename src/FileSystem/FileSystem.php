@@ -28,6 +28,16 @@ class FileSystem
   }
 
   /**
+   * Get Class Name (ChatGPT)
+   */
+  public static function getClass(string $filename): string
+  {
+    $className = explode('\\', $filename);
+
+    return end($className);
+  }
+
+  /**
    * Get Class Directory (ChatGPT)
    */
   public static function getClassDirectory(mixed $object)

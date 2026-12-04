@@ -2,8 +2,8 @@
 
 namespace Atusan\Components;
 
-use Atusan\Controller\Module;
-use Atusan\XML\XMLExtended;
+// use Atusan\Controller\Module;
+// use Atusan\XML\XMLExtended;
 
 abstract class DataViewBase extends ComponentNest
 {
@@ -11,12 +11,12 @@ abstract class DataViewBase extends ComponentNest
 
   protected int $index = 0;
 
-  function __construct(Module $owner, XMLExtended $xml)
-  {
-    parent::__construct($owner, $xml);
+  // function __construct(Module $owner, XMLExtended $xml)
+  // {
+  //   parent::__construct($owner, $xml);
 
-    $this->set('type', basename(get_class($this)));
-  }
+  //   $this->set('type', basename(get_class($this)));
+  // }
 
   /**
    * Import
