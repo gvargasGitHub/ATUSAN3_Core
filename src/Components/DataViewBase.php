@@ -11,13 +11,6 @@ abstract class DataViewBase extends ComponentNest
 
   protected int $index = 0;
 
-  // function __construct(Module $owner, XMLExtended $xml)
-  // {
-  //   parent::__construct($owner, $xml);
-
-  //   $this->set('type', basename(get_class($this)));
-  // }
-
   /**
    * Import
    * @param array $data
