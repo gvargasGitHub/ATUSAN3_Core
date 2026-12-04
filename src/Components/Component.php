@@ -13,7 +13,7 @@ abstract class Component implements ComponentInterface
 
   function __construct(Module $owner, XMLExtended $xml)
   {
-    $this->set('id', ($xml->hasAttribute('id')) ? $xml->getAttribute('id') : basename(get_class($this)));
+    $this->set('id', ($xml->hasAttribute('id')) ? $xml->getAttribute('id') : FileSystem::getClass(get_class($this)));
     $this->setXml($xml);
     $this->setOwner($owner);
 

@@ -1,5 +1,5 @@
 <script>
-  var <?= $this->get('id') ?> = new DataTree("<?= $this->get('id') ?>", "<?= $this->getOwner()->get('id') ?>");
+  var <?= $this->get('id') ?> = new <?= $this->get('type') ?>("<?= $this->get('id') ?>", "<?= $this->getOwner()->get('id') ?>");
 </script>
 <div id="<?= $this->get('id') ?>" class="ats-dataview ats-datatree">
   <div class="header"><?= $this->get('title') ?></div>
