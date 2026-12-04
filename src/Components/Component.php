@@ -4,6 +4,7 @@ namespace Atusan\Components;
 
 use Atusan\Components\Traits\TraitComponent;
 use Atusan\Controller\Module;
+use Atusan\FileSystem\FileSystem;
 use Atusan\XML\XMLExtended;
 
 abstract class Component implements ComponentInterface
@@ -16,6 +17,6 @@ abstract class Component implements ComponentInterface
     $this->setXml($xml);
     $this->setOwner($owner);
 
-    $this->set('type', basename(get_class($this)));
+    $this->set('type', FileSystem::getClass(get_class($this)));
   }
 }
